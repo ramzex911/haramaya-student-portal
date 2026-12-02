@@ -1,0 +1,483 @@
+
+/* ==========================================
+   PART 1: UNIVERSAL SELECTOR AND BOX MODEL
+========================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ==========================================
+   PART 2: BODY AND INHERITANCE
+========================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333333;
+    line-height: 1.6;
+    background-color: #f1f5f1;
+}
+
+
+/* ==========================================
+   PART 3: HEADER
+========================================== */
+
+header {
+    background-color: #123c32;
+    color: white;
+    text-align: center;
+
+    padding: 30px;
+    margin-bottom: 0;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: white;
+    font-size: 16px;
+}
+
+
+/* ==========================================
+   PART 4: NAVIGATION AND LINKS
+========================================== */
+
+nav {
+    background-color: #222222;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+
+    padding: 10px 15px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #198754;
+    border-radius: 5px;
+}
+
+
+/* ==========================================
+   PART 5: MAIN CONTENT
+========================================== */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+
+    margin: 25px auto;
+}
+
+
+/* ==========================================
+   PART 6: SECTIONS AND TYPOGRAPHY
+========================================== */
+
+section {
+    background-color: white;
+
+    padding: 25px;
+    margin-bottom: 25px;
+
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #145c43;
+    text-align: center;
+
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+section p {
+    margin-bottom: 10px;
+}
+
+
+/* ==========================================
+   PART 7: UNIVERSITY IMAGE
+========================================== */
+
+
+
+img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+/* ==========================================
+   PART 8: STUDENT PROFILE CARD
+========================================== */
+
+.profile-card {
+    width: 100%;
+    max-width: 450px;
+
+    background-color: #f8fff9;
+
+    padding: 25px;
+    margin: 20px auto;
+
+    border: 2px solid #198754;
+    border-radius: 12px;
+}
+
+.profile-card h3 {
+    color: #145c43;
+    text-align: center;
+
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.profile-card p {
+    margin-bottom: 10px;
+}
+
+
+/* ==========================================
+   PART 9: PROFILE BUTTON
+========================================== */
+
+.profile-button {
+    display: inline-block;
+
+    background-color: #198754;
+    color: white;
+
+    text-decoration: none;
+
+    padding: 10px 18px;
+    margin-top: 15px;
+
+    border-radius: 5px;
+}
+
+.profile-button:hover {
+    background-color: #11613b;
+}
+
+
+/* ==========================================
+   PART 10: COURSE CARDS
+========================================== */
+
+
+
+/* Course grid layout */
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.course-card {
+    min-width: 0;
+}
+.course-card h3 {
+    color: #145c43;
+    margin-bottom: 10px;
+}
+
+
+/* ==========================================
+   PART 11: STUDENT RECORDS TABLE
+========================================== */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+caption {
+    font-weight: bold;
+    padding: 12px;
+    color: #145c43;
+}
+
+th,
+td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+}
+
+th {
+    background-color: #145c43;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #edf5ef;
+}
+
+tbody tr:hover {
+    background-color: #d9eddf;
+}
+
+
+/* ==========================================
+   PART 12: REGISTRATION FORM
+========================================== */
+
+form {
+    max-width: 650px;
+    margin: auto;
+}
+
+fieldset {
+    border: 1px solid #198754;
+    border-radius: 8px;
+
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #145c43;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input,
+select {
+    width: 100%;
+
+    padding: 11px;
+    margin-bottom: 15px;
+
+    border: 1px solid #bbbbbb;
+    border-radius: 5px;
+
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #198754;
+    border-color: #198754;
+}
+
+
+/* Radio button styling */
+
+.form-label {
+    font-weight: bold;
+}
+
+.radio-group {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 15px;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.radio-group input {
+    width: auto;
+    margin: 0;
+}
+
+
+/* ==========================================
+   PART 13: FORM BUTTONS
+========================================== */
+
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    background-color: #198754;
+    color: white;
+
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #11613b;
+}
+
+.reset-button {
+    background-color: #555555;
+}
+
+.reset-button:hover {
+    background-color: #333333;
+}
+
+
+/* ==========================================
+   PART 14: NOTICE BOARD
+========================================== */
+
+.notice-board {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.notice {
+    flex: 1 1 220px;
+
+    background-color: #f7faf7;
+
+    padding: 20px;
+    border: 2px solid #198754;
+    border-radius: 8px;
+}
+
+.notice h3 {
+    color: #145c43;
+    margin-bottom: 10px;
+}
+
+
+/* ==========================================
+   PART 15: CLASS AND ID SPECIFICITY
+========================================== */
+
+.urgent {
+    background-color: #fff1f1;
+}
+
+#important {
+    color: #b00020;
+    border-color: #b00020;
+}
+
+#important h3 {
+    color: #b00020;
+}
+
+
+/* ==========================================
+   PART 16: ASIDE
+========================================== */
+
+aside {
+    background-color: #e1eee5;
+
+    padding: 25px;
+    margin-bottom: 25px;
+
+    border-left: 5px solid #198754;
+    border-radius: 5px;
+}
+
+aside h2 {
+    color: #145c43;
+    margin-bottom: 10px;
+}
+
+aside ul {
+    padding-left: 25px;
+}
+
+aside a {
+    color: #145c43;
+}
+
+
+/* ==========================================
+   PART 17: FOOTER
+========================================== */
+
+footer {
+    background-color: #123c32;
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #b9edc9;
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   PART 18: CASCADE AND SOURCE ORDER
+========================================== */
+
+/* General paragraph color */
+
+p {
+    color: #333333;
+}
+
+/* Header paragraph override */
+
+header p {
+    color: white;
+}
+
+/* Important notice override */
+
+#important {
+    color: #b00020;
+}
+
+
+/* Tablet */
+@media (max-width: 768px) {
+    .course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+}
+s
+
+
+/* ==========================================
+   END OF CSS
+========================================== */

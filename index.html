@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Haramaya University Student Portal</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         PART 1: SEMANTIC HTML - HEADER
+    ====================================== -->
+
+    <header id="home">
+        <h1>Haramaya University</h1>
+        <p>Student Management Portal</p>
+        <p>Welcome to Your Academic Dashboard</p>
+    </header>
+
+
+    <!-- =====================================
+         PART 2: LINKS AND NAVIGATION
+    ====================================== -->
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#profile">My Profile</a>
+        <a href="#courses">Courses</a>
+        <a href="#students">Students</a>
+        <a href="#registration">Registration</a>
+        <a href="#notices">Notices</a>
+    </nav>
+
+
+    <!-- =====================================
+         PART 3: MAIN CONTENT
+    ====================================== -->
+
+    <main>
+
+        <!-- UNIVERSITY INTRODUCTION -->
+        <section id="about">
+
+            <h2>About Our University</h2>
+
+            <p>
+                Haramaya University is an institution of higher
+                education committed to academic excellence,
+                research and innovation.
+            </p>
+
+            <!-- IMAGE -->
+         <img src="image/campus.jpg" alt="Haramaya University Campus"> 
+
+            <p>
+                Official Website:
+                <a
+                    href="https://www.haramaya.edu.et/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Visit Haramaya University
+                </a>
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             PART 4: STUDENT PROFILE
+        ====================================== -->
+
+        <section id="profile">
+
+            <h2>My Student Profile</h2>
+
+            <div class="profile-card">
+
+                <h3>Abdi Ahmed</h3>
+
+                <p><strong>Student ID:</strong> HU001</p>
+
+                <p>
+                    <strong>Department:</strong>
+                    Software Engineering
+                </p>
+
+                <p><strong>Academic Year:</strong> Fourth Year</p>
+
+                <p><strong>University:</strong> Haramaya University</p>
+
+                <a href="#registration" class="profile-button">
+                    Update Registration
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PART 5: STUDENT COURSES
+        ====================================== -->
+
+        <section id="courses">
+
+            <h2>My Courses</h2>
+
+            <div class="course-container">
+
+                <article class="course-card">
+                    <h3>Web Design and Programming I</h3>
+                    <p>HTML, CSS, JavaScript and PHP.</p>
+                </article>
+
+                <article class="course-card">
+                    <h3>Artificial Intelligence</h3>
+                    <p>Introduction to intelligent systems.</p>
+                </article>
+
+                <article class="course-card">
+                    <h3>Advanced Database Systems</h3>
+                    <p>Database design and SQL.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PART 6: STUDENT RECORDS TABLE
+        ====================================== -->
+
+        <section id="students">
+
+            <h2>Student Records</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <caption>
+                        Software Engineering Student Information
+                    </caption>
+
+                    <thead>
+
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Full Name</th>
+                            <th>Department</th>
+                            <th>Year</th>
+                            <th>GPA</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>HU001</td>
+                            <td>Abdi Ahmed</td>
+                            <td>Software Engineering</td>
+                            <td>4</td>
+                            <td>3.75</td>
+                        </tr>
+
+                        <tr>
+                            <td>HU002</td>
+                            <td>Ali Hassan</td>
+                            <td>Computer Science</td>
+                            <td>3</td>
+                            <td>3.50</td>
+                        </tr>
+
+                        <tr>
+                            <td>HU003</td>
+                            <td>Sara Mohammed</td>
+                            <td>Information Technology</td>
+                            <td>2</td>
+                            <td>3.80</td>
+                        </tr>
+
+                        <tr>
+                            <td>HU004</td>
+                            <td>Hana Ahmed</td>
+                            <td>Software Engineering</td>
+                            <td>4</td>
+                            <td>3.90</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PART 7: STUDENT REGISTRATION FORM
+        ====================================== -->
+
+        <section id="registration">
+
+            <h2>Student Registration</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <label for="fullname">Full Name:</label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                    <label for="studentid">Student ID:</label>
+
+                    <input
+                        type="text"
+                        id="studentid"
+                        name="studentid"
+                        placeholder="HU001"
+                        required
+                    >
+
+                    <label for="email">Email Address:</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@email.com"
+                        required
+                    >
+
+                    <label for="birthdate">Date of Birth:</label>
+
+                    <input
+                        type="date"
+                        id="birthdate"
+                        name="birthdate"
+                    >
+
+                    <p class="form-label">Gender:</p>
+
+                    <div class="radio-group">
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Male"
+                                required
+                            >
+                            Male
+                        </label>
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Female"
+                            >
+                            Female
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+
+                <fieldset>
+
+                    <legend>Academic Information</legend>
+
+                    <label for="department">Department:</label>
+
+                    <select
+                        id="department"
+                        name="department"
+                        required
+                    >
+
+                        <option value="">Select Department</option>
+
+                        <option value="SE">
+                            Software Engineering
+                        </option>
+
+                        <option value="CS">
+                            Computer Science
+                        </option>
+
+                        <option value="IT">
+                            Information Technology
+                        </option>
+
+                        <option value="IS">
+                            Information Systems
+                        </option>
+
+                    </select>
+
+                    <label for="year">Academic Year:</label>
+
+                    <select id="year" name="year" required>
+
+                        <option value="">Select Year</option>
+                        <option value="1">First Year</option>
+                        <option value="2">Second Year</option>
+                        <option value="3">Third Year</option>
+                        <option value="4">Fourth Year</option>
+                        <option value="5">Fifth Year</option>
+
+                    </select>
+
+                </fieldset>
+
+
+                <fieldset>
+
+                    <legend>Account Information</legend>
+
+                    <label for="password">Password:</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        minlength="8"
+                        placeholder="Enter password"
+                        required
+                    >
+
+                    <label for="confirm-password">
+                        Confirm Password:
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm-password"
+                        minlength="8"
+                        placeholder="Confirm password"
+                        required
+                    >
+
+                </fieldset>
+
+
+                <div class="form-buttons">
+
+                    <button type="submit">
+                        Register Student
+                    </button>
+
+                    <button type="reset" class="reset-button">
+                        Clear Form
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+
+        <!-- =====================================
+             PART 8: UNIVERSITY NOTICES
+        ====================================== -->
+
+        <section id="notices">
+
+            <h2>University Notice Board</h2>
+
+            <div class="notice-board">
+
+                <article class="notice">
+                    <h3>Course Registration</h3>
+
+                    <p>
+                        Registration for new courses is open.
+                    </p>
+                </article>
+
+
+                <article class="notice urgent" id="important">
+
+                    <h3>Examination Announcement</h3>
+
+                    <p>
+                        Examinations begin next Monday.
+                    </p>
+
+                </article>
+
+
+                <article class="notice">
+
+                    <h3>Library Announcement</h3>
+
+                    <p>
+                        Library working hours have been updated.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PART 9: ASIDE CONTENT
+        ====================================== -->
+
+        <aside>
+
+            <h2>Useful Student Resources</h2>
+
+            <ul>
+
+                <li>
+                    <a href="https://www.haramaya.edu.et/">
+                        University Website
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#courses">
+                        Academic Courses
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#students">
+                        Student Records
+                    </a>
+                </li>
+
+            </ul>
+
+        </aside>
+
+    </main>
+
+
+    <!-- =====================================
+         PART 10: FOOTER
+    ====================================== -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 Haramaya University Student Portal
+        </p>
+
+        <p>
+            Designed for Web Design and Programming I
+        </p>
+
+        <a href="#home">Back to Top</a>
+
+    </footer>
+
+</body>
+</html>
